@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(222, 47%, 11%);
+  --color-foreground: hsl(210, 40%, 98%);
+  --color-card: hsl(222, 47%, 15%);
+  --color-card-foreground: hsl(210, 40%, 98%);
+  --color-primary: hsl(217, 91%, 60%);
+  --color-primary-foreground: hsl(222, 47%, 11%);
+  --color-secondary: hsl(222, 47%, 20%);
+  --color-secondary-foreground: hsl(210, 40%, 98%);
+  --color-muted: hsl(222, 47%, 20%);
+  --color-muted-foreground: hsl(215, 20%, 65%);
+  --color-accent: hsl(217, 91%, 60%);
+  --color-accent-foreground: hsl(222, 47%, 11%);
+  --color-destructive: hsl(0, 84%, 60%);
+  --color-destructive-foreground: hsl(210, 40%, 98%);
+  --color-border: hsl(222, 47%, 20%);
+  --color-input: hsl(222, 47%, 20%);
+  --color-ring: hsl(217, 91%, 60%);
+  
+  /* Ocean colors */
+  --color-ocean-900: hsl(222, 47%, 11%);
+  --color-ocean-800: hsl(222, 47%, 15%);
+  --color-ocean-700: hsl(222, 47%, 20%);
+  --color-ocean-600: hsl(217, 91%, 60%);
+  
+  /* Coral health colors */
+  --color-coral-healthy: hsl(142, 76%, 60%);
+  --color-coral-bleached: hsl(0, 84%, 60%);
+  --color-coral-stressed: hsl(45, 93%, 57%);
+  --color-coral-diseased: hsl(270, 60%, 50%);
+  
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-ocean-900 text-foreground;
+  }
+}
