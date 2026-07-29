@@ -1,0 +1,21 @@
+SCIENTIFIC LITERATURE SUMMARIES: MAURITIUS CORAL REEFS
+
+================================================================================
+1. Nazurally et al. (2025) - "Evaluating Coral Farming Strategies in Mauritius"
+- Focus: Comparative study of coral cultivation techniques in Mauritian lagoons.
+- Key Findings: Specimens of Acropora muricata, Acropora selago, and Pocillopora damicornis were cultivated using mid-water rope nurseries and fixed substrate tables. Pocillopora damicornis showed superior survival and growth rates relative to branching Acropora species under high-turbidity conditions, making it a prime candidate for "corals of opportunity" restoration in Mauritius.
+
+================================================================================
+2. Doorga et al. (2023) - "Risk assessment of coral reef vulnerability to climate change in Mauritius"
+- Focus: Spatial analysis of coral reef resilience against global and local stressors.
+- Key Findings: While global thermal stress is the primary driver of bleaching, local stressors (sedimentation, wastewater discharge, and overfishing of herbivores) significantly reduce the baseline resilience of Mauritian reefs. The study recommends prioritizing watershed management and marine protected area (MPA) enforcement to buy time for reefs facing climate change.
+
+================================================================================
+3. Obura et al. (GCRMN, 2017/2022) - "Status of Coral Reefs in the Western Indian Ocean"
+- Focus: Regional synthesis including Mauritius.
+- Key Findings: Mauritius reefs showed selective bleaching during the 3rd global bleaching event, with massive corals sometimes faring better than branching morphologies. Post-bleaching recovery is highly dependent on the presence of herbivorous fish to prevent macroalgal dominance. The report emphasizes the need to harmonize monitoring protocols across SW Indian Ocean island states (Comoros, Madagascar, Mauritius, Reunion, Seychelles).
+
+================================================================================
+4. McClanahan et al. (2005) - "Effects of geography, taxa, water flow, and temperature variation on coral bleaching"
+- Focus: Comparative bleaching susceptibility in the WIO.
+- Key Findings: In Mauritius, genera such as Acropora and Millepora bleached proportionally more than in other WIO regions like Kenya, highlighting the unique thermal and hydrodynamic context of the Mauritian lagoon system. Pocillopora and Porites demonstrated higher relative tolerance.

@@ -1,0 +1,39 @@
+AI MODEL CARD: MauriReef-Bleach-Detect-v2
+
+================================================================================
+1. MODEL DETAILS
+================================================================================
+- Model Name: MauriReef-Bleach-Detect-v2
+- Model Type: Convolutional Neural Network (CNN) with U-Net architecture for semantic segmentation.
+- Task: Pixel-level classification of benthic cover from underwater imagery.
+- Classes: [0] Healthy Coral, [1] Pale Coral, [2] Bleached Coral, [3] Recent Mortality, [4] Macroalgae, [5] Sand/Rubble.
+- Developer: (Hypothetical) Mauritius Ocean Technology Incubator / NRII AI Lab.
+
+================================================================================
+2. TRAINING DATA
+================================================================================
+- Dataset Size: 15,400 annotated underwater images (1024x1024 resolution).
+- Geographic Origin: Blue Bay Marine Park, Flic en Flac, Trou aux Biches, and Rodrigues lagoon.
+- Annotation: Pixel-level masks created by marine biologists from AFRC and Reef Conservation Mauritius, validated against GCRMN standards.
+- Augmentation: Color jittering (to simulate varying water column light attenuation), rotation, and synthetic turbidity addition.
+
+================================================================================
+3. PERFORMANCE METRICS
+================================================================================
+- Mean Intersection over Union (mIoU): 0.82
+- F1-Score (Bleached Coral Class): 0.85
+- Inference Time: ~45ms per image on an NVIDIA T4 GPU (suitable for edge deployment on underwater drones or buoy-mounted cameras).
+- Validation: Cross-validated against manual photo-quadrat analysis by human experts, showing a 92% correlation in % bleaching estimates.
+
+================================================================================
+4. LIMITATIONS & BIASES
+================================================================================
+- Turbidity: Performance degrades significantly (mIoU drops to ~0.65) in high-turbidity waters, which are common in Mauritian lagoons after heavy rainfall or cyclones.
+- Species Bias: The model is highly accurate on branching (Acropora) and massive (Porites) corals but struggles to distinguish between encrusting Montipora and certain algal crusts.
+- Depth: Trained primarily on shallow reef data (2m–15m depth). Performance is unverified for mesophotic (deep) reefs.
+
+================================================================================
+5. INTENDED USE & ETHICAL CONSIDERATIONS
+================================================================================
+- Intended Use: To assist marine biologists and park rangers in rapidly processing large volumes of reef survey imagery, enabling near-real-time bleaching alerts.
+- Ethical Consideration: AI outputs should be treated as decision-support tools, not replacements for expert human verification, especially when triggering management interventions.

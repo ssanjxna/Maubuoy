@@ -1,0 +1,34 @@
+MAURITIUS REEF-MONITORING PROTOCOLS & HISTORICAL SITE REPORTS
+
+================================================================================
+1. INSTITUTIONAL MONITORING NETWORK
+================================================================================
+- Lead Agencies: Albion Fisheries Research Centre (AFRC) under the Ministry of Fisheries, and the Mauritius Oceanography Institute (MOI). The upcoming International Centre for Ocean Studies (ICOS) will further centralize this data.
+- Network: Regional Coral Reef Monitoring Network (aligned with GCRMN).
+- Frequency: Biannual to annual surveys at permanent monitoring stations.
+- Scope: Approximately 12 permanent sites around the main island of Mauritius, with parallel, independently run monitoring programs in Rodrigues and the outer islands.
+
+================================================================================
+2. HISTORICAL SITE REPORT: BLUE BAY MARINE PARK
+================================================================================
+- Location: South-east coast of Mauritius.
+- Status: Proclaimed a National Park under the Wildlife and National Parks Act in October 1997.
+- Area: 3.53 km² (353 hectares) of fringing reef and lagoon.
+- Historical Baseline: Historically characterized by high live coral cover (dominated by Acropora and Porites) and high fish biomass.
+- Vulnerabilities: 
+  1. Sedimentation from nearby coastal development and river runoff.
+  2. Thermal stress during El Niño years.
+  3. Physical damage from unregulated anchoring and recreational activities.
+- Recent Events: The 2020 MV Wakashio oil spill contaminated areas stretching toward the south-east, prompting intensive emergency benthic monitoring and subsequent long-term impact assessments by AFRC and international partners.
+
+================================================================================
+3. HISTORICAL SITE REPORT: FLIC EN FLAC & WEST COAST REEFS
+================================================================================
+- Characteristics: Highly exposed to prevailing south-easterly trade winds, leading to higher wave energy and sediment resuspension.
+- Monitoring Focus: Resilience of massive Porites colonies and the impact of coastal erosion on reef health. 
+- Data Trend: Shows a gradual shift from branching coral dominance to more stress-tolerant massive corals and increased macroalgal cover in areas with high nutrient runoff.
+
+================================================================================
+4. DATA MANAGEMENT
+================================================================================
+- All monitoring data is intended to feed into the National Research and Innovation Institute (NRII) database, supporting the hydrography and oceanic research framework outlined in the 2026/2027 Budget.

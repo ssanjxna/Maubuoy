@@ -1,0 +1,26 @@
+CORAL BLEACHING & MORTALITY DEFINITIONS (GCRMN STANDARD)
+
+To ensure data harmonization across the Western Indian Ocean (WIO), Mauritius monitoring teams (AFRC, MOI, NGOs) use the following standardized visual assessment categories.
+
+================================================================================
+1. CORAL HEALTH & BLEACHING GRADES
+================================================================================
+- Grade 0: Healthy. Normal, species-specific coloration.
+- Grade 1: Pale. Loss of some color, but still clearly identifiable as living tissue. Indicates mild thermal stress.
+- Grade 2: Partially Bleached. 1% to 50% of the colony's tissue is white (zooxanthellae expelled), while the rest remains pigmented.
+- Grade 3: Fully Bleached. >50% to 100% of the colony's tissue is stark white. The coral is alive but starving and highly vulnerable to disease.
+- Grade 4: Fluorescing. Colony exhibits bright blue, pink, or yellow fluorescent pigments. This is a stress response (sunscreen production) often preceding or accompanying bleaching.
+
+================================================================================
+2. MORTALITY DEFINITIONS
+================================================================================
+- Recent Mortality: The coral skeleton is bare (no living tissue) but is covered in a thin film of algal turf or sediment. Tissue loss occurred recently (typically < 6 months).
+- Old Mortality: The bare skeleton shows signs of macroalgal overgrowth, bioerosion (e.g., sponge or worm boring), or significant sediment accumulation. Tissue loss occurred > 6 months ago.
+- Broken / Rubble: Physical destruction of the colony structure, often due to cyclone wave action or anchor damage. May still contain living fragments.
+
+================================================================================
+3. MAURITIUS BLEACHING CONTEXT
+================================================================================
+- Historical Events: Mauritius experienced severe, widespread bleaching during the global events of 1998 and 2016. 
+- Recent Monitoring: Localized bleaching is monitored annually by AFRC. Massive corals (Porites) often show selective bleaching, while branching Acropora may experience higher mortality if thermal stress is prolonged.
+- Compounding Stressors: Bleaching mortality in Mauritius is often exacerbated by local stressors, including agricultural runoff, sedimentation, and occasional algal blooms in semi-enclosed lagoons.

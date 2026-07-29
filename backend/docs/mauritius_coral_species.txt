@@ -1,0 +1,38 @@
+MAURITIUS CORAL SPECIES DESCRIPTIONS FOR RESTORATION
+
+Mauritius hosts approximately 159 hard coral species. The following are the primary genera targeted for monitoring and restoration due to their ecological role and response to local conditions.
+
+================================================================================
+1. Acropora spp. (e.g., Acropora muricata, Acropora selago)
+- Common Name: Staghorn / Table Coral
+- Morphology: Fast-growing, branching or tabular structures.
+- Ecological Role: Primary reef builders; provide complex 3D habitat for juvenile fish and invertebrates.
+- Restoration Suitability: HIGH. Excellent growth rates in Mauritian lagoons. However, they are highly susceptible to thermal bleaching and cyclone damage. Ideal for mid-water nurseries.
+
+================================================================================
+2. Pocillopora spp. (e.g., Pocillopora damicornis, Pocillopora verrucosa)
+- Common Name: Cauliflower Coral
+- Morphology: Bushy, branching colonies with small corallites.
+- Ecological Role: Early colonizers of disturbed reefs; provide moderate structural complexity.
+- Restoration Suitability: HIGH. Highly resilient to environmental fluctuations. P. damicornis is a brooding species, making it easy to propagate from small fragments ("corals of opportunity").
+
+================================================================================
+3. Porites spp. (e.g., Porites lutea, Porites rus)
+- Common Name: Massive Boulder Coral / Lobe Coral
+- Morphology: Slow-growing, massive, dome-shaped or encrusting structures.
+- Ecological Role: Long-term reef framework builders; highly stable.
+- Restoration Suitability: MODERATE. Growth is very slow (1–2 cm/year), making nursery cultivation less efficient. However, they are highly thermally tolerant and serve as crucial "refugia" species during bleaching events.
+
+================================================================================
+4. Montipora spp. & Favia/Favites spp.
+- Common Name: Plating Coral / Brain Coral
+- Morphology: Encrusting, plating, or massive with meandering valleys.
+- Ecological Role: Contribute to substrate stabilization and biodiversity.
+- Restoration Suitability: MODERATE. Often used in direct outplanting of larger fragments rather than extended nursery phases.
+
+================================================================================
+5. Millepora spp.
+- Common Name: Fire Coral
+- Morphology: Calcified, branching or encrusting structures (technically a hydrozoan, not a true coral).
+- Ecological Role: Rapid colonizer, provides sharp structural complexity.
+- Note: Requires careful handling due to potent nematocysts (stinging cells).

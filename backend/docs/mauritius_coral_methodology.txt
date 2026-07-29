@@ -1,0 +1,36 @@
+MAURITIUS CORAL RESTORATION METHODOLOGY & SURVEY MANUALS
+
+================================================================================
+1. PROJECT METHODOLOGY: CORAL FARMING & RESTORATION
+================================================================================
+Based on local trials by the Albion Fisheries Research Centre (AFRC) and NGOs like Reef Conservation Mauritius, the standard methodology follows these phases:
+
+Phase 1: Fragment Collection ("Corals of Opportunity")
+- Source: Collect naturally broken fragments from the reef substrate after cyclones or boat damage, avoiding the harvesting of healthy colonies.
+- Target Species: Fast-growing branching corals (Acropora, Pocillopora) and resilient massive corals (Porites).
+
+Phase 2: Nursery Cultivation
+- Mid-Water Rope Nurseries: Fragments are tied to horizontal PVC or nylon ropes suspended 1–2 meters below the surface. This maximizes water flow, reduces sedimentation, and minimizes benthic predator access.
+- Growth Monitoring: Measured monthly for linear extension (cm/month) and survival rate. In Mauritian lagoons, Acropora muricata shows average growth of 4–6 cm/month under optimal conditions.
+
+Phase 3: Outplanting
+- Site Selection: Degraded reef areas within Marine Protected Areas (e.g., Blue Bay Marine Park) with stable substrate and low sedimentation.
+- Attachment: Fragments are secured to the reef using marine-safe epoxy putty or stainless steel nails. Outplanting is scheduled during the cooler, calmer winter months (May–October) to minimize thermal stress.
+
+================================================================================
+2. SURVEY MANUALS: ECOLOGICAL MONITORING PROTOCOLS
+================================================================================
+Mauritius adheres to the Global Coral Reef Monitoring Network (GCRMN) baseline scientific monitoring methods, adapted for local conditions by the Mauritius Oceanography Institute (MOI) and AFRC.
+
+A. Line Intercept Transect (LIT)
+- A 10m or 20m transect tape is laid across the reef contour.
+- Observers record the benthic category (e.g., live coral, dead coral, macroalgae, sand, rubble) directly under the tape at 50cm intervals.
+- Provides percentage cover data for long-term trend analysis.
+
+B. Photo-Quadrat Survey
+- High-resolution photographs are taken at 1m intervals along the transect.
+- Images are analyzed using software (e.g., CoralNet, CPCe) with machine learning models trained on Western Indian Ocean (WIO) coral datasets.
+- Allows for permanent archival and re-analysis of benthic composition.
+
+C. Visual Census (Fish & Invertebrates)
+- Belt transects (e.g., 25m x 5m) are swum to record the abundance and size of key herbivorous fish (e.g., parrotfish, surgeonfish) which are critical for controlling macroalgae on recovering reefs.
